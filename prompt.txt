@@ -1,0 +1,12 @@
+Set up my complete global AI Skills, Categorized Skills Library, Subagents, and Hachi Local Agent Engine on this PC. Detect my OS (Windows PowerShell or macOS/Linux bash) and use the appropriate commands.
+
+1. Clone `https://github.com/Shrishant1cog/AiSkills.git` into a temporary folder and read its `README.md`.
+2. Copy all contents cleanly into my global Antigravity directories:
+   - `AiSkills/skills/*` -> `~/.gemini/config/skills/` (24 core active skills: `gravitas`, `gravitas-python`, `gravitas-typescript`, `gravitas-security`, `gravitas-perf`, `gravitas-highstakes`, `python-automation-snippets`, `api-anything`, `ai-agents-blueprints`, `free-llm-apis`, `hachi-agent`, `hackathon-mvp-planner`, `greenscreen-character-cutout`, `frontend-design`, `docs`, `docx`, `pdf`, `pdf-reading`, `pptx`, `xlsx`, `file-reading`, `study-and-writing`, `skill-creator`, `skill-router`)
+   - `AiSkills/skills-library/*` -> `~/.gemini/config/skills-library/` (283 specialist skills sorted into 11 category folders: `coding`, `editing-and-media`, `design-and-ui`, `ai-and-agents`, `security-and-testing`, `documents-and-writing`, `game-and-3d`, `marketing-and-growth`, `business-sales-finance`, `gis-and-academic`, `specialized` + `INDEX.md`)
+   - `AiSkills/agents/*` -> `~/.gemini/config/agents/` (7 subagents: `greenscreen-cutter`, `cutout-reviewer`, `remotion-scene-integrator`, `web-researcher`, `code-reviewer`, `mvp-builder`, `hachi-engine`)
+   - `AiSkills/agency-agents/*` -> `~/.gemini/antigravity/skills/agency-agents/` (299 division-organized role `.md` files)
+3. Keep `skills/` lean (only the 24 core skills) and follow `skill-router` so skills in `skills-library/<category>/` are only loaded on demand for matching tasks.
+4. Register the 7 subagents from `~/.gemini/config/agents/*.md` via `define_subagent` whenever needed (plus Gravitas's 5 agents in `skills/gravitas/agents/`).
+5. Clone `https://github.com/OpenGigantic/hachi.git` into `~/.gemini/antigravity/scratch/hachi`, verify Python (>= 3.11), `uv`, and Node.js (>= 22.13 for `api-anything`), then run `uv sync`, `uv run hachi --help`, and `uv run hachi doctor` (skip interactive `hachi quickstart`).
+6. Delete the temporary `AiSkills` clone, verify exact file and folder counts at every destination, and report a concise verification summary.

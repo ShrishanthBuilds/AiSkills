@@ -11,6 +11,7 @@ Designed so any AI coding assistant (Antigravity, Claude Code, Cursor, Codex, Ge
 ```text
 AiSkills/
 ├── README.md
+├── prompt.txt                      # One-shot AI setup prompt for new machines
 ├── skills/                         # 24 core everyday active skills
 │   └── <skill-name>/SKILL.md
 ├── skills-library/                 # 283 specialist skills sorted into 11 categories
@@ -26,7 +27,12 @@ AiSkills/
 
 ## Quick Install (For Humans & AI Agents)
 
-### Antigravity (Windows PowerShell)
+### One-Shot AI Integration (`prompt.txt`)
+To automatically install and configure this entire setup on another PC (core skills, categorized skills library, subagents, agency role files, and the Hachi engine), copy the prompt in [`prompt.txt`](prompt.txt) and paste it into Antigravity (or any AI coding agent)—or tell your agent:
+
+> *"Read `https://github.com/Shrishant1cog/AiSkills/blob/main/prompt.txt` and execute the full setup."*
+
+### Manual Install — Antigravity (Windows PowerShell)
 ```powershell
 git clone https://github.com/Shrishant1cog/AiSkills.git "$env:TEMP\AiSkills"
 New-Item -ItemType Directory -Force -Path "$HOME\.gemini\config\skills", "$HOME\.gemini\config\skills-library", "$HOME\.gemini\config\agents", "$HOME\.gemini\antigravity\skills\agency-agents" | Out-Null
