@@ -65,6 +65,7 @@ Each `.md` file in `agents/` contains YAML frontmatter (`name`, `description`, `
 | `ai-agents-blueprints` | [`skills/ai-agents-blueprints/SKILL.md`](skills/ai-agents-blueprints/SKILL.md) | Framework selection (LangGraph, CrewAI, AutoGen, Agno, LlamaIndex), industry agent patterns, and subagent templates. |
 | `free-llm-apis` | [`skills/free-llm-apis/SKILL.md`](skills/free-llm-apis/SKILL.md) | Permanent free-tier LLM APIs (Groq, OpenRouter `:free`, Gemini, Cerebras, NVIDIA NIM, Cohere, Aion Labs) via OpenAI-compatible SDKs. |
 | `api-anything` | [`skills/api-anything/SKILL.md`](skills/api-anything/SKILL.md) | Converts websites without public APIs into structured HTTP endpoints & MCP tools (`npx -y api-anything`, requires Node >= 22.13). |
+| `hachi-agent` | [`skills/hachi-agent/SKILL.md`](skills/hachi-agent/SKILL.md) | Operates, configures, and authors ObjectGraph (`.og`) skills for the Hachi local AI agent engine (`OpenGigantic/hachi`). |
 | `python-automation-snippets` | [`skills/python-automation-snippets/SKILL.md`](skills/python-automation-snippets/SKILL.md) | Scaffolds Python automation utilities (OCR, TTS/STT, PDFs, scraping, OpenCV, email, file organization) using modern libraries. |
 
 ### Video & Media
@@ -109,6 +110,7 @@ Each `.md` file in `agents/` contains YAML frontmatter (`name`, `description`, `
 | `web-researcher` | [`agents/web-researcher.md`](agents/web-researcher.md) | No | Read-only primary-source web & documentation researcher. |
 | `code-reviewer` | [`agents/code-reviewer.md`](agents/code-reviewer.md) | No | Read-only diff/code auditor for bugs, security, and edge cases. |
 | `mvp-builder` | [`agents/mvp-builder.md`](agents/mvp-builder.md) | Yes | Rapid scoped MVP implementer and verifier. |
+| `hachi-engine` | [`agents/hachi-engine.md`](agents/hachi-engine.md) | Yes | Operates the local Hachi AI agent engine (`uv run hachi ...`) and authors/lints `.og` skills. |
 
 ### GRAVITAS Engineering Subagents (`skills/gravitas/agents/`)
 | Agent | File | Role |
