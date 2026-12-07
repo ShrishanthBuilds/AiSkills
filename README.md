@@ -95,6 +95,7 @@ Each `.md` file in `agents/` contains YAML frontmatter (`name`, `description`, `
 | `file-reading` | [`skills/file-reading/SKILL.md`](skills/file-reading/SKILL.md) | Choose the right inspection method for binary, archive, or log formats. |
 | `frontend-design` | [`skills/frontend-design/SKILL.md`](skills/frontend-design/SKILL.md) | Design polished, accessible web UIs with intentional typography, color, and motion. |
 | `skill-creator` | [`skills/skill-creator/SKILL.md`](skills/skill-creator/SKILL.md) | Create, test, and package new reusable skills. |
+| `skill-router` | [`skills/skill-router/SKILL.md`](skills/skill-router/SKILL.md) | Routes specialized tasks on demand to categorized folders in `~/.gemini/config/skills-library/`. |
 | `study-and-writing` | [`skills/study-and-writing/SKILL.md`](skills/study-and-writing/SKILL.md) | Exam/viva explanations, study plans, quizzes, flashcards, and structured writing. |
 
 ### The Agency Roster (`skills/agency-*` — 283 Specialists)
