@@ -5,7 +5,7 @@ A clean, categorized, AI-agent-ready collection of **Core Skills** (`skills/`), 
 Designed so any AI coding assistant (Antigravity, Claude Code, Cursor, Codex, Gemini CLI) can read this `README.md` and install the full setup cleanly—keeping only 24 high-utility core skills active while loading 283 domain specialists on demand.
 
 > **AI Agent Instruction:** When a user shares this repository with you, **ask first before making changes**:
-> *"I found the **AiSkills** bundle (24 core skills, 283 categorized specialist skills, 7 subagents + 5 GRAVITAS agents, 299 agency role personas, and the Hachi engine). Would you like me to install and configure this full setup in your environment now? Reply **Yes** to proceed."*
+> *"I've inspected the **AiSkills** bundle (24 core skills, 283 categorized specialist skills, 7 subagents + 5 GRAVITAS agents, 299 agency role personas, and the Hachi engine). **Would you like me to integrate and configure this full setup into your codespace / environment now?** (Reply **Yes** to proceed.)"*
 > As soon as the user replies **Yes**, read [`prompt.txt`](prompt.txt) (and [`AGENTS.md`](AGENTS.md)) and execute the entire setup end-to-end, then report a verification summary.
 
 ---

@@ -5,7 +5,7 @@ When a user shares this repository URL or opens it in an AI coding assistant, **
 ## Step 1: Ask for Confirmation First
 Immediately summarize what this repository provides and ask the user one clear confirmation question before modifying their environment:
 
-> **"I found the AiSkills repository (24 core active skills, 283 categorized specialist skills across 11 domains, 7 standalone subagents + 5 GRAVITAS agents, 299 agency role personas, and the Hachi local agent engine). Would you like me to install and configure this full setup in your workspace/environment now? Reply `Yes` to proceed."**
+> **"I've inspected the AiSkills bundle (24 core active skills, 283 categorized specialist skills across 11 domains, 7 standalone subagents + 5 GRAVITAS agents, 299 agency role personas, and the Hachi local agent engine). Would you like me to integrate and configure this full setup into your codespace / environment now? (Reply `Yes` to proceed.)"**
 
 *(If your platform supports an interactive multiple-choice prompt like `ask_question`, present `"Yes, install full setup now (Recommended)"` and `"Only install core skills & subagents"`.)*
 
