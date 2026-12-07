@@ -9,8 +9,8 @@ description: >-
 
 # Skill Library Router
 
-Active everyday skills live in `~/.gemini/config/skills/`.
-Specialized domain skills live in `~/.gemini/config/skills-library/<category>/`
+Active everyday skills live in `C:\Users\mdnik\.gemini\config\skills\`.
+Specialized domain skills live in `C:\Users\mdnik\.gemini\config\skills-library\<category>\`
 so they are only loaded when needed for that specific type of work.
 
 ## Category Map
@@ -30,6 +30,6 @@ so they are only loaded when needed for that specific type of work.
 | Healthcare, support, other niche domains | `specialized/` |
 
 ## How to Use
-1. Check `~/.gemini/config/skills-library/INDEX.md` or list the matching category folder.
-2. Read only the relevant `<skill-name>/SKILL.md` for the current task.
+1. Check `C:\Users\mdnik\.gemini\config\skills-library\INDEX.md` or list the matching category folder.
+2. Read only the relevant `<skill-name>\SKILL.md` for the current task.
 3. Never bulk-load unrelated categories.

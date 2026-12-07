@@ -11,18 +11,14 @@ description: >-
 Hachi (`OpenGigantic/hachi`) is a local-first agent engine with budget caps,
 code-enforced permissions, and ObjectGraph (`.og`) skills.
 
-## Setup & Prerequisites
-- **Runtime**: Python 3.11+ and `uv` (plus Node.js 22+ for the `frontend/` Web UI).
-- **Clone & Install**:
-  ```powershell
-  git clone https://github.com/OpenGigantic/hachi.git
-  cd hachi
-  uv sync
-  ```
+## Local Checkout & Prerequisites
+- **Repo path**: `C:\Users\mdnik\.gemini\antigravity\scratch\hachi`
+- **Runtime**: Python 3.11+ and `uv` (and Node.js 22+ for the `frontend/` Web UI).
 
 ## Essential Commands (Run inside the `hachi` directory)
 
 ```powershell
+uv sync                          # Install Python dependencies
 uv run hachi quickstart          # Choose a model provider and add an API key
 uv run hachi                     # Start interactive CLI / TUI
 uv run hachi doctor              # Diagnostics (--live to test key, --fix to repair)
