@@ -97,6 +97,11 @@ Each `.md` file in `agents/` contains YAML frontmatter (`name`, `description`, `
 | `skill-creator` | [`skills/skill-creator/SKILL.md`](skills/skill-creator/SKILL.md) | Create, test, and package new reusable skills. |
 | `study-and-writing` | [`skills/study-and-writing/SKILL.md`](skills/study-and-writing/SKILL.md) | Exam/viva explanations, study plans, quizzes, flashcards, and structured writing. |
 
+### The Agency Roster (`skills/agency-*` — 283 Specialists)
+Imported and converted from [`msitarzewski/agency-agents`](https://github.com/msitarzewski/agency-agents) into Antigravity-compatible `SKILL.md` files (`agency-<role>`):
+- **Divisions covered**: Academic, Design, Engineering, Finance, Game Development, GIS, Healthcare, Marketing, Paid Media, Product, Project Management, Research, Sales, Security, Spatial Computing, Specialized, Strategy, Support, and Testing.
+- **Usage**: Activate any specialist by slug (e.g., `agency-frontend-developer`, `agency-backend-architect`, `agency-reality-checker`, `agency-security-engineer`, `agency-growth-hacker`) or launch one as a subagent using its `SKILL.md` as the system prompt.
+
 ---
 
 ## Subagents Catalog (`agents/` & `skills/gravitas/agents/`)
