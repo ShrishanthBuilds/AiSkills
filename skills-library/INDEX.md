@@ -73,7 +73,7 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-workflow-architect`
 - `agency-workflow-optimizer`
 
-## coding (50)
+## coding (56)
 - `agency-api-platform-engineer`
 - `agency-backend-architect`
 - `agency-china-network-engineer`
@@ -124,8 +124,14 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-wechat-mini-program-developer`
 - `agency-wordpress-performance-engineer`
 - `agency-wordpress-shopping-cart-engineer`
+- `coderabbit-autofix`
+- `coderabbit-config`
+- `coderabbit-review`
+- `context7-cli`
+- `context7-mcp`
+- `find-docs`
 
-## design-and-ui (14)
+## design-and-ui (18)
 - `agency-accessibility-auditor`
 - `agency-brand-guardian`
 - `agency-cartography-designer`
@@ -140,6 +146,10 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-ux-architect`
 - `agency-ux-researcher`
 - `agency-whimsy-injector`
+- `mobbin-best-practices`
+- `mobbin-plain-writing`
+- `mobbin-redesign-screen`
+- `mobbin-search`
 
 ## documents-and-writing (8)
 - `agency-book-co-author`
@@ -151,7 +161,7 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-study-abroad-advisor`
 - `agency-technical-writer`
 
-## editing-and-media (12)
+## editing-and-media (16)
 - `agency-carousel-growth-engine`
 - `agency-data-visualization-engineer`
 - `agency-focus-music-architect`
@@ -164,6 +174,10 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-video-optimization-specialist`
 - `agency-video-streaming-engineer`
 - `agency-visual-storyteller`
+- `chatterbox-tts`
+- `earshot`
+- `eyes`
+- `real-sound`
 
 ## game-and-3d (25)
 - `agency-3d-scene-developer`
@@ -254,7 +268,7 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-x-twitter-intelligence-analyst`
 - `agency-zhihu-strategist`
 
-## security-and-testing (23)
+## security-and-testing (24)
 - `agency-api-tester`
 - `agency-application-security-engineer`
 - `agency-blockchain-security-auditor`
@@ -278,6 +292,7 @@ Specialist skills organized by domain. Load only the skill(s) matching the curre
 - `agency-threat-detection-engineer`
 - `agency-threat-intelligence-analyst`
 - `agency-zk-steward`
+- `coderabbit-secure`
 
 ## specialized (26)
 - `agency-aeo-foundations-architect`

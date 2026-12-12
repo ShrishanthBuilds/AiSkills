@@ -1,3 +1,6 @@
-# Gemini / Antigravity Instructions
+# Global Agent Preferences
 
-Follow [`AGENTS.md`](AGENTS.md) and [`prompt.txt`](prompt.txt): when a user shares this repository, first ask whether they want to integrate and configure the full **AiSkills** setup into their codespace/environment now, and upon a single `Yes` reply, execute [`prompt.txt`](prompt.txt) end-to-end.
+- **Skills on demand only**: Only read and follow a `SKILL.md` when the user's task directly requires that skill. Do not load or apply unrelated skills.
+- **Swarm & multi-agent delegation on demand only**: Keep simple or single-step tasks in the main agent. Only delegate to subagents when a task genuinely benefits from parallel or isolated work, and only use Swarm when `/swarm` is invoked.
+- **Browser preference (Obscura only)**: For headless browser automation, page rendering, screenshots, PDF export, scraping, and CDP/MCP browser workflows, always use `obscura` (`C:\Users\mdnik\.local\obscura\obscura.exe`) and do not launch or use other browsers (Chrome, Edge, Chromium, Playwright's bundled browser, or Puppeteer's Chromium).
+
